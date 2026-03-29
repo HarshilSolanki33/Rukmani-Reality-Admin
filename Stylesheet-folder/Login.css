@@ -1,0 +1,57 @@
+ /* LOGIN BOX */
+.login-box {
+    position: relative;
+}
+
+/* GOLD BUTTON */
+.login-btn {
+    background: rgb(185,135,75);      /* Gold */
+    color: white;
+    border: 0;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.login-btn:hover {
+    background: rgba(185,135,75,0.85);
+    transform: translateY(-2px);
+}
+
+/* DROPDOWN */
+.login-dropdown {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background: #fff;
+    width: 150px;
+    border-radius: 10px;
+    margin-top: 8px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: .3s ease;
+}
+
+.login-dropdown a {
+    display: block;
+    padding: 10px 15px;
+    color: #444;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-dropdown a:hover {
+    background: #f3f3f3;
+}
+
+/* SHOW ON HOVER */
+.login-box:hover .login-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
