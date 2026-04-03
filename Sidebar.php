@@ -50,7 +50,7 @@
 <a href="./Home.php" class="block px-4 py-2 hover:bg-gray-100">Residence Typologies</a>
 <a href="./Home.php" class="block px-4 py-2 hover:bg-gray-100">Counters Management</a>
     <a href="./Aurum_Heights.php" class="block px-4 py-2 hover:bg-gray-100">Aurum Heights</a>
-    <a href="green-residency.html" class="block px-4 py-2 hover:bg-gray-100">Green Residency</a>
+    <a href="./Rukmani_Ashwariyam.php" class="block px-4 py-2 hover:bg-gray-100">Rukmani Ashwariyam</a>
     <a href="sunshine-apartment.html" class="block px-4 py-2 hover:bg-gray-100">Sunshine Apartment</a>
     <a href="royal-palace.html" class="block px-4 py-2 hover:bg-gray-100">Royal Palace</a>
     <a href="skyline-tower.html" class="block px-4 py-2 hover:bg-gray-100">Skyline Tower</a>
@@ -371,6 +371,9 @@ class="w-8 h-8 bg-white text-black rounded-full flex items-center justify-center
 </li>
 <li class="transition">
   <a href="contact.php" class="hover:text-amber-400 cursor-pointer">Contact</a>
+</li>
+<li class="transition">
+  <a href="./manage_users.php" class="hover:text-amber-400 cursor-pointer">Manage Users</a>
 </li>
 <li class="transition">
   <a href="favorites.php" class="hover:text-amber-400 cursor-pointer">Favorites</a>

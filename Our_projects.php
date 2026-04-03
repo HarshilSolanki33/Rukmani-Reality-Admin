@@ -80,20 +80,20 @@ class="px-6 py-2 bg-yellow-600 text-white rounded-lg cursor-pointer">
             </td>
 
             <td class="px-4 py-3">
-            <img src="../Guest Side/<?= htmlspecialchars($row['image_path']); ?>" 
+           <img src="../Guest Side/<?= htmlspecialchars($row['image_path'] ?? ''); ?>"  
   class="w-32 h-20 object-cover rounded-lg border border-yellow-200">
             </td>
 
             <td class="px-4 py-3 font-semibold">
-              <?= htmlspecialchars($row['title']); ?>
+              <?= htmlspecialchars($row['title'] ?? ''); ?>
             </td>
 
             <td class="px-4 py-3">
-              <?= htmlspecialchars($row['subtitle']); ?>
+              <?= htmlspecialchars($row['subtitle'] ?? ''); ?>
             </td>
 
             <td class="px-4 py-3 text-blue-600 text-xs">
-              <?= htmlspecialchars($row['explore']); ?>
+              <?= htmlspecialchars($row['explore'] ?? ''); ?>
             </td>
 
             <td class="px-4 py-3 text-center">
